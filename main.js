@@ -16,8 +16,6 @@
   const mobileLinks    = document.querySelectorAll('.mobile-link');
   const backToTop      = document.getElementById('backToTop');
   const yearEl         = document.getElementById('year');
-  const contactForm    = document.getElementById('contactForm');
-  const formSuccess    = document.getElementById('formSuccess');
   const galleryItems   = document.querySelectorAll('.gallery-item');
   const lightbox       = document.getElementById('lightbox');
   const lightboxImg    = document.getElementById('lightboxImg');
@@ -25,7 +23,6 @@
   const lightboxPrev   = document.getElementById('lightboxPrev');
   const lightboxNext   = document.getElementById('lightboxNext');
   const lightboxBd     = document.getElementById('lightboxBackdrop');
-  const statNums       = document.querySelectorAll('.stat-number');
 
   /* =============================================
      1. SET CURRENT YEAR IN FOOTER
@@ -166,49 +163,6 @@
   }
 
   /* =============================================
-     7. ANIMATED STAT COUNTERS
-  ============================================== */
-  function animateCounter(el) {
-    const target    = parseInt(el.getAttribute('data-count'), 10);
-    const duration  = 1800;
-    const start     = performance.now();
-
-    function step(now) {
-      const elapsed  = now - start;
-      const progress = Math.min(elapsed / duration, 1);
-      // Ease-out quart
-      const eased    = 1 - Math.pow(1 - progress, 4);
-      el.textContent = Math.floor(eased * target);
-
-      if (progress < 1) {
-        requestAnimationFrame(step);
-      } else {
-        el.textContent = target;
-      }
-    }
-
-    requestAnimationFrame(step);
-  }
-
-  if ('IntersectionObserver' in window && statNums.length) {
-    const statsObserver = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            animateCounter(entry.target);
-            statsObserver.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.5 }
-    );
-
-    statNums.forEach(function (num) {
-      statsObserver.observe(num);
-    });
-  }
-
-  /* =============================================
      8. GALLERY LIGHTBOX
   ============================================== */
   const galleryImages = Array.from(document.querySelectorAll('.gallery-item img'));
@@ -282,84 +236,6 @@
         break;
     }
   });
-
-  /* =============================================
-     9. CONTACT FORM — CLIENT-SIDE VALIDATION & SUBMIT
-  ============================================== */
-  if (contactForm) {
-    contactForm.addEventListener('submit', function (e) {
-      e.preventDefault();
-
-      // Basic validation
-      const name    = document.getElementById('name');
-      const phone   = document.getElementById('phone');
-      const email   = document.getElementById('email');
-      let valid     = true;
-
-      // Clear previous errors
-      document.querySelectorAll('.form-error').forEach(function (el) { el.remove(); });
-
-      function showError(field, msg) {
-        valid = false;
-        field.style.borderColor = '#e05555';
-        const err = document.createElement('span');
-        err.className = 'form-error';
-        err.textContent = msg;
-        err.style.cssText = 'display:block; font-size:0.72rem; color:#e07777; margin-top:4px; letter-spacing:0.04em;';
-        field.parentNode.appendChild(err);
-      }
-
-      function clearError(field) {
-        field.style.borderColor = '';
-      }
-
-      // Name
-      if (!name.value.trim() || name.value.trim().length < 2) {
-        showError(name, 'Please enter your name.');
-      } else {
-        clearError(name);
-      }
-
-      // Phone — basic format check: at least 10 digits
-      const phoneDigits = phone.value.replace(/\D/g, '');
-      if (!phone.value.trim() || phoneDigits.length < 10) {
-        showError(phone, 'Please enter a valid phone number.');
-      } else {
-        clearError(phone);
-      }
-
-      // Email
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if (!email.value.trim() || !emailRegex.test(email.value.trim())) {
-        showError(email, 'Please enter a valid email address.');
-      } else {
-        clearError(email);
-      }
-
-      if (!valid) return;
-
-      // Simulate submission (replace with real backend/service)
-      const submitBtn = contactForm.querySelector('button[type="submit"]');
-      submitBtn.textContent = 'Sending...';
-      submitBtn.disabled = true;
-
-      setTimeout(function () {
-        contactForm.style.display = 'none';
-        if (formSuccess) {
-          formSuccess.removeAttribute('hidden');
-        }
-      }, 1200);
-    });
-
-    // Live clear errors on input
-    contactForm.querySelectorAll('input, select, textarea').forEach(function (field) {
-      field.addEventListener('input', function () {
-        field.style.borderColor = '';
-        const err = field.parentNode.querySelector('.form-error');
-        if (err) err.remove();
-      });
-    });
-  }
 
   /* =============================================
      10. SMOOTH SCROLL FOR ANCHOR LINKS
@@ -523,24 +399,5 @@
     }
   `;
   document.head.appendChild(rippleStyle);
-
-  /* =============================================
-     17. PHONE NUMBER AUTO-FORMATTING
-  ============================================== */
-  const phoneInput = document.getElementById('phone');
-  if (phoneInput) {
-    phoneInput.addEventListener('input', function () {
-      let val = phoneInput.value.replace(/\D/g, '');
-      if (val.length > 10) val = val.slice(0, 10);
-
-      if (val.length >= 7) {
-        phoneInput.value = '(' + val.slice(0, 3) + ') ' + val.slice(3, 6) + '-' + val.slice(6);
-      } else if (val.length >= 4) {
-        phoneInput.value = '(' + val.slice(0, 3) + ') ' + val.slice(3);
-      } else if (val.length > 0) {
-        phoneInput.value = '(' + val;
-      }
-    });
-  }
 
 })();
