@@ -445,18 +445,6 @@
   });
 
   /* =============================================
-     13. HERO BADGE — entrance
-  ============================================== */
-  window.addEventListener('DOMContentLoaded', function () {
-    const badge = document.querySelector('.hero-badge');
-    if (badge) {
-      setTimeout(function () {
-        badge.classList.add('visible');
-      }, 200);
-    }
-  });
-
-  /* =============================================
      14. NAV — Mobile accessibility: close on Escape
   ============================================== */
   document.addEventListener('keydown', function (e) {

@@ -492,35 +492,6 @@ h1, h2, h3, h4, h5 {
   );
 }
 
-/* Hero Badge */
-.hero-badge {
-  position: absolute;
-  top: clamp(100px, 14vh, 140px);
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 2;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  background: rgba(255,255,255,0.06);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(201,169,110,0.3);
-  border-radius: 100px;
-  padding: 10px 28px;
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--gold-light);
-  white-space: nowrap;
-}
-
-.badge-dot {
-  font-size: 0.5rem;
-  color: var(--gold);
-}
-
 /* Hero Content */
 .hero-content {
   position: relative;
@@ -1818,12 +1789,6 @@ h1, h2, h3, h4, h5 {
   .mobile-menu { display: flex; }
 
   /* Hero */
-  .hero-badge {
-    font-size: 0.62rem;
-    padding: 8px 18px;
-    gap: 10px;
-  }
-
   .hero-buttons { flex-direction: column; align-items: center; }
   .hero-buttons .btn { width: 100%; max-width: 320px; }
 
@@ -1881,8 +1846,6 @@ h1, h2, h3, h4, h5 {
   .logo-text {
     font-size: 0.95rem;
   }
-
-  .hero-badge { display: none; }
 
   .info-card { padding: 28px 20px; }
   .service-card { padding: 28px 24px; }
