@@ -282,64 +282,6 @@ h1, h2, h3, h4, h5 {
 .btn-full { width: 100%; }
 
 /* -----------------------------------------------
-   6. Booking Banner
------------------------------------------------ */
-.booking-banner {
-  background: var(--grad-gold);
-  color: var(--black);
-  text-align: center;
-  padding: 12px 60px 12px 20px;
-  position: relative;
-  z-index: 200;
-  transition: transform var(--dur-mid) var(--ease), opacity var(--dur-mid) var(--ease);
-}
-
-.banner-inner {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  font-size: 0.85rem;
-  font-weight: 500;
-  letter-spacing: 0.08em;
-  flex-wrap: wrap;
-}
-
-.banner-inner a {
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
-.banner-sparkle {
-  font-size: 0.65rem;
-  opacity: 0.7;
-}
-
-.banner-close {
-  position: absolute;
-  right: 16px;
-  top: 50%;
-  transform: translateY(-50%);
-  font-size: 1.2rem;
-  color: var(--black);
-  opacity: 0.6;
-  line-height: 1;
-  padding: 4px 8px;
-}
-
-.banner-close:hover { opacity: 1; }
-
-.booking-banner.hidden {
-  transform: translateY(-100%);
-  opacity: 0;
-  pointer-events: none;
-  height: 0;
-  padding: 0;
-  overflow: hidden;
-}
-
-/* -----------------------------------------------
    7. Navbar
 ----------------------------------------------- */
 .navbar {
@@ -350,8 +292,6 @@ h1, h2, h3, h4, h5 {
   z-index: 100;
   transition: background var(--dur-mid) var(--ease), box-shadow var(--dur-mid) var(--ease), top var(--dur-mid) var(--ease);
 }
-
-.navbar.has-banner { top: 40px; }
 
 .navbar.scrolled {
   background: rgba(10, 10, 10, 0.97);
@@ -1937,8 +1877,6 @@ h1, h2, h3, h4, h5 {
    22. Responsive — Small Mobile (max 480px)
 ----------------------------------------------- */
 @media (max-width: 480px) {
-
-  .banner-inner { font-size: 0.75rem; }
 
   .logo-text {
     font-size: 0.95rem;

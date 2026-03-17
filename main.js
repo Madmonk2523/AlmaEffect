@@ -14,8 +14,6 @@
   const hamburger      = document.getElementById('hamburger');
   const mobileMenu     = document.getElementById('mobileMenu');
   const mobileLinks    = document.querySelectorAll('.mobile-link');
-  const bookingBanner  = document.getElementById('bookingBanner');
-  const bannerClose    = document.getElementById('bannerClose');
   const backToTop      = document.getElementById('backToTop');
   const yearEl         = document.getElementById('year');
   const contactForm    = document.getElementById('contactForm');
@@ -36,39 +34,9 @@
     yearEl.textContent = new Date().getFullYear();
   }
 
-  /* =============================================
-     2. BOOKING BANNER — CLOSE & NAVBAR OFFSET
-  ============================================== */
-  let bannerHeight = 0;
-
-  function getBannerHeight() {
-    return bookingBanner && !bookingBanner.classList.contains('hidden')
-      ? bookingBanner.offsetHeight
-      : 0;
+  if (navbar) {
+    navbar.style.top = '0px';
   }
-
-  function updateNavbarTop() {
-    bannerHeight = getBannerHeight();
-    if (navbar) {
-      navbar.style.top = bannerHeight + 'px';
-    }
-  }
-
-  if (bannerClose) {
-    bannerClose.addEventListener('click', function () {
-      bookingBanner.classList.add('hidden');
-      updateNavbarTop();
-      sessionStorage.setItem('bannerClosed', '1');
-    });
-  }
-
-  // Restore banner state across navigation
-  if (sessionStorage.getItem('bannerClosed') === '1' && bookingBanner) {
-    bookingBanner.classList.add('hidden');
-  }
-
-  updateNavbarTop();
-  window.addEventListener('resize', updateNavbarTop);
 
   /* =============================================
      3. NAVBAR — SCROLL BEHAVIOR & ACTIVE LINKS
