@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Alma Effect Hair Studio – Where luxury meets attitude. Custom color, blonding, extensions, and flawless hair transformations in Flushing, NY. Book your appointment today." />
+  <meta name="keywords" content="hair salon, Flushing NY, custom color, blonding, extensions, luxury hair salon, The Alma Effect" />
+  <meta name="author" content="The Alma Effect Hair Studio" />
+  <meta property="og:title" content="The Alma Effect Hair Studio | Luxury Hair Salon in Flushing, NY" />
+  <meta property="og:description" content="Where luxury meets attitude. Custom color, blonding, extensions & transformations in Flushing, NY." />
+  <meta property="og:image" content="FullStoreView.jpg" />
+  <meta property="og:type" content="website" />
+  <title>The Alma Effect Hair Studio | Luxury Hair Salon – Flushing, NY</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="logo.jpg" type="image/jpeg" />
+</head>
+<body>
+
+  <!-- =============================================
+       BOOKING BANNER
+  ============================================== -->
+  <div class="booking-banner" id="bookingBanner">
+    <div class="banner-inner">
+      <span class="banner-sparkle">✦</span>
+      <p>Ready to feel unstoppable? <a href="#contact">Book your transformation today</a></p>
+      <span class="banner-sparkle">✦</span>
+    </div>
+    <button class="banner-close" id="bannerClose" aria-label="Close banner">&times;</button>
+  </div>
+
+  <!-- =============================================
+       NAVBAR
+  ============================================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#home" class="nav-logo" aria-label="The Alma Effect Hair Studio – Home">
+        <img src="logo.jpg" alt="The Alma Effect Hair Studio Logo" class="logo-img" />
+        <span class="logo-text">The Alma Effect</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <a href="#contact" class="btn btn-nav-cta">Book Now</a>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#services" class="mobile-link">Services</a>
+      <a href="#gallery" class="mobile-link">Gallery</a>
+      <a href="#reviews" class="mobile-link">Reviews</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="#contact" class="btn btn-mobile-cta">Book Now</a>
+    </nav>
+  </header>
+
+  <!-- =============================================
+       HERO SECTION
+  ============================================== -->
+  <section class="hero" id="home" aria-label="Hero section">
+    <div class="hero-bg">
+      <img src="FullStoreView.jpg" alt="The Alma Effect Hair Studio interior" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+      <div class="hero-overlay-gradient"></div>
+    </div>
+
+    <!-- Floating badge -->
+    <div class="hero-badge reveal-up" aria-hidden="true">
+      <span>Custom Color</span>
+      <span class="badge-dot">✦</span>
+      <span>Blonding</span>
+      <span class="badge-dot">✦</span>
+      <span>Extensions</span>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">Flushing, New York</p>
+      <h1 class="hero-headline reveal-up">
+        Luxury Hair.<br />
+        <em>Bold Confidence.</em><br />
+        The Alma Effect.
+      </h1>
+      <p class="hero-sub reveal-up">
+        I'm Alma — and my mission is simple: to create hair that makes you feel unstoppable.
+        Every transformation is personal, every detail intentional.
+      </p>
+      <div class="hero-buttons reveal-up">
+        <a href="#contact" class="btn btn-primary">Book Your Transformation</a>
+        <a href="#gallery" class="btn btn-outline">View Gallery</a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll" aria-hidden="true">
+      <span class="scroll-text">Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       STATS / QUICK TRUST BAR
+  ============================================== -->
+  <section class="stats-bar" aria-label="Salon statistics">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal-up">
+          <span class="stat-number" data-count="500">0</span><span class="stat-plus">+</span>
+          <p class="stat-label">Transformations</p>
+        </div>
+        <div class="stat-divider" aria-hidden="true">✦</div>
+        <div class="stat-item reveal-up">
+          <span class="stat-number" data-count="5">0</span><span class="stat-plus">★</span>
+          <p class="stat-label">Star Reviews</p>
+        </div>
+        <div class="stat-divider" aria-hidden="true">✦</div>
+        <div class="stat-item reveal-up">
+          <span class="stat-number" data-count="100">0</span><span class="stat-plus">%</span>
+          <p class="stat-label">Personalized</p>
+        </div>
+        <div class="stat-divider" aria-hidden="true">✦</div>
+        <div class="stat-item reveal-up">
+          <span class="stat-number" data-count="7">0</span><span class="stat-plus"> Days</span>
+          <p class="stat-label">A Week</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       ABOUT SECTION
+  ============================================== -->
+  <section class="about" id="about" aria-label="About Alma">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Visual side -->
+        <div class="about-visual reveal-left">
+          <div class="about-frame">
+            <div class="about-frame-inner">
+              <img src="logo.jpg" alt="The Alma Effect Hair Studio" class="about-logo-large" />
+              <div class="about-frame-accent" aria-hidden="true"></div>
+            </div>
+            <div class="about-tag">
+              <span class="about-tag-icon">✦</span>
+              <span>Est. in Flushing, NY</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text side -->
+        <div class="about-text reveal-right">
+          <span class="section-eyebrow">Our Story</span>
+          <h2 class="section-title">The Heart Behind<br /><em>The Alma Effect</em></h2>
+          <p class="about-quote">
+            "I'm Alma, the heart behind The Alma Effect Hair Studio. My mission is simple:
+            to create hair that makes you feel unstoppable 💫"
+          </p>
+          <p class="about-body">
+            The Alma Effect Hair Studio is where luxury meets attitude. We specialize in custom color,
+            blonding, extensions, and flawless hair transformations designed to turn heads.
+          </p>
+          <p class="about-body">
+            Every service is personalized, every detail matters, and healthy hair is always the priority.
+            Come for the glam, stay for The Alma Effect.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <span class="pillar-icon" aria-hidden="true">✦</span>
+              <span>Personalized Service</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon" aria-hidden="true">✦</span>
+              <span>Healthy Hair First</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon" aria-hidden="true">✦</span>
+              <span>Confidence-Boosting Results</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon" aria-hidden="true">✦</span>
+              <span>Luxury NYC Salon</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">Meet Alma &amp; Book</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SERVICES SECTION
+  ============================================== -->
+  <section class="services" id="services" aria-label="Our services">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">What We Offer</span>
+        <h2 class="section-title">Services That<br /><em>Transform</em></h2>
+        <p class="section-subtitle">Every appointment is a tailored luxury experience. No cookie-cutter results — only you, elevated.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Custom Color -->
+        <article class="service-card reveal-up" aria-label="Custom Color service">
+          <div class="service-icon-wrap" aria-hidden="true">
+            <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M22 42 C22 42 24 28 32 24 C40 20 44 28 40 36 C36 44 28 44 22 42Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <circle cx="32" cy="30" r="4" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3 class="service-name">Custom Color</h3>
+          <p class="service-desc">Bespoke color formulation crafted exclusively for your skin tone, lifestyle, and vision. From rich brunettes to dimensional blondes — your color, perfected.</p>
+          <a href="#contact" class="service-link">Book This Service <span aria-hidden="true">→</span></a>
+        </article>
+
+        <!-- Blonding -->
+        <article class="service-card reveal-up" aria-label="Blonding service">
+          <div class="service-icon-wrap" aria-hidden="true">
+            <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M32 16 L36 28 L48 28 L38 36 L42 48 L32 40 L22 48 L26 36 L16 28 L28 28 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <h3 class="service-name">Blonding</h3>
+          <p class="service-desc">Balayage, highlights, toning — masterfully applied for sun-kissed, lived-in blonde perfection. We protect your hair's integrity every step of the way.</p>
+          <a href="#contact" class="service-link">Book This Service <span aria-hidden="true">→</span></a>
+        </article>
+
+        <!-- Extensions -->
+        <article class="service-card reveal-up" aria-label="Extensions service">
+          <div class="service-icon-wrap" aria-hidden="true">
+            <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M24 18 C24 18 22 32 26 42 M32 16 C32 16 32 32 32 44 M40 18 C40 18 42 32 38 42" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="service-name">Extensions</h3>
+          <p class="service-desc">Add length, volume, and dimension with premium extensions that blend seamlessly and move naturally. Wake up with the hair you've always dreamed of.</p>
+          <a href="#contact" class="service-link">Book This Service <span aria-hidden="true">→</span></a>
+        </article>
+
+        <!-- Hair Transformations -->
+        <article class="service-card reveal-up" aria-label="Hair Transformations service">
+          <div class="service-icon-wrap" aria-hidden="true">
+            <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M20 44 L28 20 L32 32 L36 24 L44 44" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="service-name">Hair Transformations</h3>
+          <p class="service-desc">Complete reinventions — color corrections, dramatic style changes, total hair makeovers. We turn your Pinterest board into your reflection.</p>
+          <a href="#contact" class="service-link">Book This Service <span aria-hidden="true">→</span></a>
+        </article>
+
+        <!-- Cut & Blowout -->
+        <article class="service-card reveal-up" aria-label="Cut and Blowout service">
+          <div class="service-icon-wrap" aria-hidden="true">
+            <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="22" cy="26" r="5" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="22" cy="40" r="5" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="26" y1="28" x2="46" y2="20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="26" y1="38" x2="46" y2="46" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="service-name">Cut &amp; Blowout</h3>
+          <p class="service-desc">Precision cuts and salon-quality blowouts that leave you looking and feeling like you just stepped off a runway. Every strand shaped with intention.</p>
+          <a href="#contact" class="service-link">Book This Service <span aria-hidden="true">→</span></a>
+        </article>
+
+        <!-- Healthy Hair Treatments -->
+        <article class="service-card reveal-up" aria-label="Healthy Hair Treatments service">
+          <div class="service-icon-wrap" aria-hidden="true">
+            <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M32 48 C32 48 18 40 18 28 C18 22 24 18 32 22 C40 18 46 22 46 28 C46 40 32 48 32 48Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <path d="M32 36 C32 36 26 32 26 28 C26 26 29 24 32 26 C35 24 38 26 38 28 C38 32 32 36 32 36Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <h3 class="service-name">Healthy Hair Treatments</h3>
+          <p class="service-desc">Restorative treatments, deep conditioning, and bond-building services that repair, strengthen, and revive. Because great color starts with great hair health.</p>
+          <a href="#contact" class="service-link">Book This Service <span aria-hidden="true">→</span></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       WHY CHOOSE US / THE ALMA EFFECT
+  ============================================== -->
+  <section class="why-us" id="why-us" aria-label="Why choose The Alma Effect">
+    <div class="why-us-overlay" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow light">The Difference</span>
+        <h2 class="section-title light">Why The Alma Effect<br /><em>Is Unlike Any Other</em></h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card reveal-up">
+          <div class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M24 4 L28 16 L40 16 L30 24 L34 36 L24 28 L14 36 L18 24 L8 16 L20 16 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <h3>Luxury Meets Attitude</h3>
+          <p>We blend high-end salon expertise with a bold, personalized experience you won't find anywhere else.</p>
+        </div>
+
+        <div class="why-card reveal-up">
+          <div class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <circle cx="24" cy="18" r="8" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M8 44 C8 36 15 30 24 30 C33 30 40 36 40 44" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>100% Personalized</h3>
+          <p>Every client is unique. We design your service around your lifestyle, goals, and the exact look you're after.</p>
+        </div>
+
+        <div class="why-card reveal-up">
+          <div class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M24 44 C24 44 8 34 8 22 C8 15 15 10 24 14 C33 10 40 15 40 22 C40 34 24 44 24 44Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <h3>Healthy Hair First</h3>
+          <p>Stunning color and styles without sacrifice. We prioritize your hair's health in every single service.</p>
+        </div>
+
+        <div class="why-card reveal-up">
+          <div class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <rect x="8" y="8" width="32" height="32" rx="4" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M16 24 L22 30 L32 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Detail-Oriented Craft</h3>
+          <p>Nothing leaves the chair unless it's perfect. Every highlight, cut, and finish is executed with obsessive precision.</p>
+        </div>
+
+        <div class="why-card reveal-up">
+          <div class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <rect x="6" y="14" width="36" height="26" rx="3" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M16 14 L16 10 C16 8 18 6 24 6 C30 6 32 8 32 10 L32 14" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="24" cy="26" r="4" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3>Gorgeous Modern Studio</h3>
+          <p>A new, beautiful, modern space in Flushing, NY designed to make you feel like the main character from the moment you walk in.</p>
+        </div>
+
+        <div class="why-card reveal-up">
+          <div class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M24 8 L27 18 L38 18 L29 25 L32 36 L24 29 L16 36 L19 25 L10 18 L21 18 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <path d="M18 42 L24 38 L30 42" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Confidence-Boosting Results</h3>
+          <p>You leave not just looking better — you leave feeling like an entirely different, unstoppable version of yourself.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       GALLERY SECTION
+  ============================================== -->
+  <section class="gallery" id="gallery" aria-label="Hair transformation gallery">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">The Work</span>
+        <h2 class="section-title">Transformations That<br /><em>Turn Heads</em></h2>
+        <p class="section-subtitle">Every photo tells a story. Every story starts with a chair at The Alma Effect.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--large reveal-up" data-index="0">
+          <img src="gallery1.jpg" alt="Hair transformation at The Alma Effect Hair Studio" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-zoom" aria-hidden="true">✦ View</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up" data-index="1">
+          <img src="gallery2.jpg" alt="Hair transformation at The Alma Effect Hair Studio" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-zoom" aria-hidden="true">✦ View</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up" data-index="2">
+          <img src="gallery3.jpg" alt="Hair transformation at The Alma Effect Hair Studio" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-zoom" aria-hidden="true">✦ View</span>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item--tall reveal-up" data-index="3">
+          <img src="gallery4.jpg" alt="Hair transformation at The Alma Effect Hair Studio" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-zoom" aria-hidden="true">✦ View</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up" data-index="4">
+          <img src="gallery5.jpg" alt="Hair transformation at The Alma Effect Hair Studio" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-zoom" aria-hidden="true">✦ View</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up" data-index="5">
+          <img src="gallery6.jpg" alt="Hair transformation at The Alma Effect Hair Studio" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-zoom" aria-hidden="true">✦ View</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-cta reveal-up">
+        <a href="https://www.instagram.com/thealmaeffecthairstudio/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">
+          See More on Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8592;</button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next image">&#8594;</button>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg" />
+    </div>
+  </div>
+
+  <!-- =============================================
+       REVIEWS / TESTIMONIALS SECTION
+  ============================================== -->
+  <section class="reviews" id="reviews" aria-label="Client reviews and testimonials">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">The Verdict</span>
+        <h2 class="section-title">Words From Our<br /><em>Glam Family</em></h2>
+        <div class="reviews-stars" aria-label="5 out of 5 stars">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+
+        <!-- Review 1 -->
+        <article class="review-card reveal-up" aria-label="Review by Samantha Lizzul">
+          <div class="review-quote-mark" aria-hidden="true">"</div>
+          <div class="review-stars" aria-label="5 stars">★★★★★</div>
+          <blockquote class="review-text">
+            Absolutely obsessed with my hair! Alma did an incredible job with my highlights, cut, and blowout.
+            The color is perfectly blended, the cut is so flattering, and the blowout made me feel like a whole new person.
+            The salon is gorgeous—new, modern, and such a great vibe.
+            Alma is not only incredibly talented, but also so sweet, professional, and made the entire experience relaxing and enjoyable.
+            I left feeling confident, refreshed, and already can't wait for my next appointment. Highly recommend! 💇🏼‍♀️✨
+          </blockquote>
+          <footer class="review-author">
+            <div class="review-avatar" aria-hidden="true">SL</div>
+            <div>
+              <cite class="review-name">Samantha Lizzul</cite>
+              <span class="review-source">Google Review</span>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Review 2 -->
+        <article class="review-card review-card--featured reveal-up" aria-label="Review by Yomarie Letriz">
+          <div class="review-quote-mark" aria-hidden="true">"</div>
+          <div class="review-stars" aria-label="5 stars">★★★★★</div>
+          <blockquote class="review-text">
+            I had an amazing experience at Alma Effect Hair Studio. Alma did my color and exceeded my expectations completely.
+            She is incredibly kind, professional, and detail-oriented. My hair came out absolutely perfect —
+            better than I imagined. I will definitely be back!
+          </blockquote>
+          <footer class="review-author">
+            <div class="review-avatar" aria-hidden="true">YL</div>
+            <div>
+              <cite class="review-name">Yomarie Letriz</cite>
+              <span class="review-source">Google Review</span>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Review 3 -->
+        <article class="review-card reveal-up" aria-label="Review by Elizabeth P">
+          <div class="review-quote-mark" aria-hidden="true">"</div>
+          <div class="review-stars" aria-label="5 stars">★★★★★</div>
+          <blockquote class="review-text">
+            I can't get over what an amazing job Alma did. My hair was in dire need of a refresh.
+            It went from long, dry and damaged to bouncy and healthy. I am excited to have her in the neighborhood.
+            The salon is so beautiful and I am looking forward to coming back soon!
+          </blockquote>
+          <footer class="review-author">
+            <div class="review-avatar" aria-hidden="true">EP</div>
+            <div>
+              <cite class="review-name">Elizabeth P</cite>
+              <span class="review-source">Google Review</span>
+            </div>
+          </footer>
+        </article>
+
+      </div>
+
+      <div class="reviews-cta reveal-up">
+        <p>Ready to write your own success story?</p>
+        <a href="#contact" class="btn btn-primary">Book Your Transformation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       INSTAGRAM / SOCIAL SECTION
+  ============================================== -->
+  <section class="instagram-section" id="instagram" aria-label="Instagram social proof">
+    <div class="instagram-overlay" aria-hidden="true"></div>
+    <div class="container">
+      <div class="instagram-content reveal-up">
+        <div class="instagram-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+          </svg>
+        </div>
+        <span class="section-eyebrow light">Follow Along</span>
+        <h2 class="section-title light">
+          See the Magic<br /><em>In Real Time</em>
+        </h2>
+        <p class="instagram-sub">
+          Follow us on Instagram for daily inspiration, behind-the-scenes transformations,
+          and the work that keeps clients coming back.
+        </p>
+        <a
+          href="https://www.instagram.com/thealmaeffecthairstudio/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-instagram"
+          aria-label="Follow The Alma Effect Hair Studio on Instagram"
+        >
+          @thealmaeffecthairstudio
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       CONTACT / BOOKING SECTION
+  ============================================== -->
+  <section class="contact" id="contact" aria-label="Contact and booking">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Let's Connect</span>
+        <h2 class="section-title">Book Your<br /><em>Transformation</em></h2>
+        <p class="section-subtitle">Fill out the form and Alma will reach out to confirm your appointment.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Form -->
+        <div class="contact-form-wrap reveal-left">
+          <form class="contact-form" id="contactForm" novalidate aria-label="Booking form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" placeholder="First &amp; Last Name" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number <span class="required" aria-hidden="true">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="(000) 000-0000" required autocomplete="tel" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address <span class="required" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="service">Service Interested In</label>
+              <select id="service" name="service">
+                <option value="" disabled selected>Select a Service</option>
+                <option value="custom-color">Custom Color</option>
+                <option value="blonding">Blonding / Highlights</option>
+                <option value="extensions">Extensions</option>
+                <option value="transformation">Hair Transformation</option>
+                <option value="cut-blowout">Cut &amp; Blowout</option>
+                <option value="healthy-treatment">Healthy Hair Treatment</option>
+                <option value="other">Other / Not Sure Yet</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Tell Alma About Your Goals</label>
+              <textarea id="message" name="message" rows="4" placeholder="Describe your dream hair, current condition, or any questions you have..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Book My Appointment ✦
+            </button>
+            <p class="form-note">We'll reach out within 24 hours to confirm your booking.</p>
+          </form>
+          <!-- Success Message (hidden by default) -->
+          <div class="form-success" id="formSuccess" hidden>
+            <div class="success-icon" aria-hidden="true">✦</div>
+            <h3>You're on the list!</h3>
+            <p>Thank you for reaching out. Alma will be in touch within 24 hours to confirm your appointment.</p>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info reveal-right">
+          <div class="info-card">
+            <h3 class="info-title">Find Us</h3>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <span class="info-label">Address</span>
+                <a href="https://maps.google.com/?q=15-31+149th+St,+Flushing,+NY+11357" target="_blank" rel="noopener noreferrer" class="info-value info-link">
+                  15-31 149th St<br />Flushing, NY 11357
+                </a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <span class="info-label">Phone</span>
+                <a href="tel:+16462382065" class="info-value info-link">(646) 238-2065</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/>
+                </svg>
+              </div>
+              <div>
+                <span class="info-label">Instagram</span>
+                <a href="https://www.instagram.com/thealmaeffecthairstudio/" target="_blank" rel="noopener noreferrer" class="info-value info-link">@thealmaeffecthairstudio</a>
+              </div>
+            </div>
+
+            <!-- Hours -->
+            <div class="hours-block">
+              <h4 class="hours-title">Studio Hours</h4>
+              <div class="hours-grid">
+                <div class="hours-row">
+                  <span class="hours-day">Monday – Friday</span>
+                  <span class="hours-time">10 AM – 7 PM</span>
+                </div>
+                <div class="hours-row">
+                  <span class="hours-day">Saturday</span>
+                  <span class="hours-time">10 AM – 7 PM</span>
+                </div>
+                <div class="hours-row">
+                  <span class="hours-day">Sunday</span>
+                  <span class="hours-time">11 AM – 5 PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map placeholder -->
+          <div class="map-placeholder" aria-label="Map of salon location">
+            <a href="https://maps.google.com/?q=15-31+149th+St,+Flushing,+NY+11357" target="_blank" rel="noopener noreferrer" class="map-link" aria-label="Open in Google Maps">
+              <div class="map-pin" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/>
+                </svg>
+              </div>
+              <span>15-31 149th St, Flushing, NY 11357</span>
+              <span class="map-cta">Open in Google Maps →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       FOOTER
+  ============================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Brand Column -->
+          <div class="footer-brand">
+            <a href="#home" class="footer-logo-wrap" aria-label="The Alma Effect Hair Studio – Back to top">
+              <img src="logo.jpg" alt="The Alma Effect Hair Studio Logo" class="footer-logo" />
+            </a>
+            <p class="footer-tagline">
+              Where luxury meets attitude.<br />
+              Come for the glam, stay for<br />
+              <strong>The Alma Effect.</strong>
+            </p>
+            <a href="https://www.instagram.com/thealmaeffecthairstudio/" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Follow on Instagram">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/>
+              </svg>
+              Instagram
+            </a>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-links">
+            <h4 class="footer-heading">Quick Links</h4>
+            <nav aria-label="Footer navigation">
+              <a href="#home">Home</a>
+              <a href="#about">About Alma</a>
+              <a href="#services">Services</a>
+              <a href="#gallery">Gallery</a>
+              <a href="#reviews">Reviews</a>
+              <a href="#contact">Book Now</a>
+            </nav>
+          </div>
+
+          <!-- Services -->
+          <div class="footer-links">
+            <h4 class="footer-heading">Services</h4>
+            <nav aria-label="Services navigation">
+              <a href="#services">Custom Color</a>
+              <a href="#services">Blonding</a>
+              <a href="#services">Extensions</a>
+              <a href="#services">Hair Transformations</a>
+              <a href="#services">Cut &amp; Blowout</a>
+              <a href="#services">Hair Treatments</a>
+            </nav>
+          </div>
+
+          <!-- Contact -->
+          <div class="footer-contact">
+            <h4 class="footer-heading">Contact</h4>
+            <p>
+              <a href="https://maps.google.com/?q=15-31+149th+St,+Flushing,+NY+11357" target="_blank" rel="noopener noreferrer">
+                15-31 149th St<br />Flushing, NY 11357
+              </a>
+            </p>
+            <p><a href="tel:+16462382065">(646) 238-2065</a></p>
+            <p><a href="https://www.instagram.com/thealmaeffecthairstudio/" target="_blank" rel="noopener noreferrer">@thealmaeffecthairstudio</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="year"></span> The Alma Effect Hair Studio. All rights reserved.</p>
+        <p class="footer-made">Crafted with love for Alma ✦</p>
+      </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none">
+        <path d="M18 15L12 9L6 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </footer>
+
+  <!-- Main JavaScript -->
+  <script src="main.js"></script>
+</body>
+</html>
