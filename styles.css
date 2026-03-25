@@ -532,6 +532,10 @@ h1, h2, h3, h4, h5 {
   display: block;
 }
 
+.hero-studio-name {
+  color: var(--gold);
+}
+
 .hero-sub {
   font-size: clamp(1rem, 1.8vw, 1.15rem);
   color: rgba(255,255,255,0.8);
@@ -1436,6 +1440,12 @@ h1, h2, h3, h4, h5 {
 
 .contact .map-placeholder {
   min-height: 170px;
+}
+
+.map-embed {
+  width: 100%;
+  min-height: 280px;
+  border: 0;
 }
 
 /* -----------------------------------------------
