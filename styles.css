@@ -958,6 +958,25 @@ h1, h2, h3, h4, h5 {
 
 .gallery-cta { text-align: center; }
 
+/* Gallery Coming Soon */
+.gallery-coming-soon {
+  text-align: center;
+  padding: 80px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.gallery-coming-soon-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 300;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--color-gold, #c9a96e);
+  margin: 0;
+}
+
 /* Lightbox */
 .lightbox {
   position: fixed;
